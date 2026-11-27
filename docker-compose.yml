@@ -27,7 +27,7 @@ services:
       SPRING.DATASOURCE.PASSWORD: mikaelson22
     command: mvn spring-boot:run
     ports:
-      - 80:80
+      - 80:8080
     depends_on:
       - db
     networks:
